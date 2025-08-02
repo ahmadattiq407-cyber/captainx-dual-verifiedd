@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Join Verified Channels</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .verified {
+      height: 28px;
+      margin: 0 5px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #1b74e4;
+      color: white;
+      padding: 12px 25px;
+      margin: 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .countdown {
+      font-size: 18px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Join Our Verified Channels</h1>
+  <img class="verified" src="https://i.ibb.co/4W2G7T8/blue-tick.png" alt="Verified" />
+  <img class="verified" src="https://i.ibb.co/4W2G7T8/blue-tick.png" alt="Verified" />
+  <p>We are verified on Meta, Google, and Telegram. Be part of something real.</p>
+
+  <a class="btn" id="telegramBtn" href="https://t.me/khaking001" target="_blank">Join Telegram</a>
+  <a class="btn" id="whatsappBtn" href="https://chat.whatsapp.com/BdQN6SSEi6SEDhGHWU5syW" target="_blank">Join WhatsApp</a>
+
+  <div class="countdown">Redirecting in <span id="counter">10</span> seconds...</div>
+
+  <script>
+    let counter = 10;
+    const timer = setInterval(() => {
+      counter--;
+      document.getElementById("counter").innerText = counter;
+      if (counter === 5) {
+        window.location.href = "https://t.me/khaking001";
+      }
+      if (counter === 0) {
+        window.location.href = "https://chat.whatsapp.com/BdQN6SSEi6SEDhGHWU5syW";
+        clearInterval(timer);
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
